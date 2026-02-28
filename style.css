@@ -10,3 +10,11 @@ h1 {
 button:hover {
     background-color: yellow;
 }
+h1 {
+    animation: move 2s infinite alternate;
+}
+
+@keyframes move {
+    from { transform: translateX(0); }
+    to { transform: translateX(50px); }
+}
